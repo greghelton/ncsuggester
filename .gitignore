@@ -1,0 +1,4 @@
+ncsuggester
+*.o
+*.dSYM/
+.DS_Store
